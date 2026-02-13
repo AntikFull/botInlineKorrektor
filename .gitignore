@@ -1,0 +1,38 @@
+# Байткод Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# Виртуальное окружение
+venv/
+.venv/
+env/
+
+# Переменные окружения (СЕКРЕТЫ!)
+.env
+
+# База данных
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Логи
+*.log
+
+# Дистрибуция
+dist/
+build/
+*.egg-info/
